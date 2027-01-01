@@ -281,14 +281,32 @@ img {
         min-height: 0;
     }
 
-    /* Title artwork on top, farm scene behind the season buttons
-       instead of a flat gradient. */
+    /* Stretch the title artwork downward behind the buttons, with
+       an undistorted copy on top that fades into the stretched one,
+       so the same sky and mountains continue to the bottom. */
     .home-page {
-        background-image:
-            url("assets/Wallpaper2.jpg"),
-            url("assets/WallpaperSpring.jpg");
-        background-position: right top, center;
-        background-size: 175vw auto, cover;
+        position: relative;
+        background-image: url("assets/Wallpaper2.jpg");
+        background-position: 35% -82dvh;
+        background-size: 175vw 190dvh;
+    }
+
+    .home-page::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("assets/Wallpaper2.jpg");
+        background-position: right top;
+        background-size: 175vw auto;
+        background-repeat: no-repeat;
+        mask-image: linear-gradient(to bottom, black 0 34dvh, transparent 46dvh);
+        pointer-events: none;
+    }
+
+    .home-page .page-main,
+    .home-page .site-footer {
+        position: relative;
+        z-index: 1;
     }
 
     .calendar-main {
