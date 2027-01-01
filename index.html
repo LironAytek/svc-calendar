@@ -2,51 +2,55 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SVC Calendar — choose a season to view its Stardew Valley calendar.">
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="assets/favicon2.png">
+    <link rel="icon" type="image/png" href="assets/favicon2.png">
     <title>SVC - Calendar</title>
 </head>
-<body>
+<body class="home-page">
+    <main class="page-main">
+        <h1 class="visually-hidden">Stardew Valley Calendar</h1>
 
-<div id="container1">
-    <a href="wintercal.html">
-        <img 
-            class="winter btn" 
-            src="assets/Winter_button.jpg"
-            alt="winter button" height="380px" width="380px">
-    </a>      
-</div>
+        <nav class="season-grid" aria-label="Choose a season">
+            <a class="season-link season-link--spring" href="springcal.html" aria-label="Open the spring calendar">
+                <img
+                    class="season-button season-button--spring"
+                    src="assets/Spring_button.jpg"
+                    alt=""
+                    width="447"
+                    height="449">
+            </a>
 
-<div id="container2">
-    <a href="springcal.html">
-        <img 
-            class="spring btn" 
-            src="assets/Spring_button.jpg"
-            alt="spring button" height="380px" width="380px">
-    </a>      
-</div>
+            <a class="season-link season-link--summer" href="summercal.html" aria-label="Open the summer calendar">
+                <img
+                    class="season-button season-button--summer"
+                    src="assets/Summer_button.jpg"
+                    alt=""
+                    width="447"
+                    height="449">
+            </a>
 
-<div id="container3">
-    <a href="fallcal.html">
-        <img 
-            class="fall btn" 
-            src="assets/fall_button.jpg"
-            alt="fall button" height="380px" width="380px">
-    </a>      
-</div>
+            <a class="season-link season-link--fall" href="fallcal.html" aria-label="Open the fall calendar">
+                <img
+                    class="season-button season-button--fall"
+                    src="assets/fall_button.jpg"
+                    alt=""
+                    width="447"
+                    height="449">
+            </a>
 
-<div id="container4">
-    <a href="summercal.html">
-        <img 
-            class="summer btn" 
-            src="assets/Summer_button.jpg"
-            alt="summer button" height="380px" width="380px">
-    </a>      
-</div>
+            <a class="season-link season-link--winter" href="wintercal.html" aria-label="Open the winter calendar">
+                <img
+                    class="season-button season-button--winter"
+                    src="assets/Winter_button.jpg"
+                    alt=""
+                    width="447"
+                    height="449">
+            </a>
+        </nav>
+    </main>
 
-
-    <footer>Copyright &copy; 2021 Liron Aytek Israel, inc All rights reserved.</footer>
+    <footer class="site-footer">Copyright &copy; 2021 Liron Aytek Israel, inc All rights reserved.</footer>
 </body>
 </html>
