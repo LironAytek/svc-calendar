@@ -1,4 +1,4 @@
-# SVC Calendar ### ▶ [Check out the page!](https://lironaytek.github.io/svc-calendar//)
+# SVC Calendar ▶ [Check out the page!](https://lironaytek.github.io/svc-calendar//)
 
 ![SVC Calendar preview](assets/final.png)
 
