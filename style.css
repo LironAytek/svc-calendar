@@ -189,7 +189,15 @@ img {
 
 .back-link {
     position: absolute;
-    right: clamp(0.75rem, 2.5vw, 2.5rem);
+    /* Anchor to the screen edge, not the figure: the figure stops
+       growing at 96rem and centers, so on wider screens a plain
+       right offset leaves the button halfway over the calendar.
+       Subtracting half the extra screen width pushes it back out
+       to the same margin from the edge of the screen. */
+    right: calc(
+        clamp(0.75rem, 1.5vw, 1.5rem) -
+            max(0rem, (100vw - 96rem) / 2)
+    );
     bottom: clamp(0.75rem, 3vh, 2rem);
     display: block;
     width: clamp(7.5rem, 16vw, 15rem);
