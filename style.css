@@ -281,6 +281,16 @@ img {
         min-height: 0;
     }
 
+    /* Title artwork on top, farm scene behind the season buttons
+       instead of a flat gradient. */
+    .home-page {
+        background-image:
+            url("assets/Wallpaper2.jpg"),
+            url("assets/WallpaperSpring.jpg");
+        background-position: right top, center;
+        background-size: 175vw auto, cover;
+    }
+
     .calendar-main {
         align-items: center;
         padding: 1rem max(0.5rem, env(safe-area-inset-right))
