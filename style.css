@@ -268,7 +268,26 @@ img {
     }
 }
 
-@media (max-height: 32rem) and (orientation: landscape) {
+/* Phones in landscape: fit everything on one screen.
+   The 2x2 season grid takes the full available height on the left
+   so the title in the wallpaper stays clear on the right, and a
+   season calendar gets the full height with Back as a side rail. */
+@media (orientation: landscape) and (max-height: 32rem) and (max-width: 64rem) {
+    body {
+        height: 100dvh;
+        min-height: 0;
+    }
+
+    .page-main {
+        min-height: 0;
+    }
+
+    .site-footer {
+        padding: 0.25rem max(0.75rem, env(safe-area-inset-right)) 0.35rem
+            max(0.75rem, env(safe-area-inset-left));
+        font-size: 0.7rem;
+    }
+
     .home-page {
         background-image: url("assets/Wallpaper2.jpg");
         background-position: center;
@@ -277,12 +296,66 @@ img {
 
     .home-page .page-main {
         align-items: center;
-        padding: 0.75rem 1rem;
+        justify-content: flex-start;
+        padding: 0.5rem max(1rem, env(safe-area-inset-right)) 0.25rem
+            max(1rem, env(safe-area-inset-left));
     }
 
     .season-grid {
-        width: min(58vw, calc(100svh - 6rem));
-        margin-inline-start: clamp(0rem, 4vw, 4rem);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(0.5rem, 2vmin, 0.875rem);
+        width: min(calc(100dvh - 3.5rem), 52vw);
+        margin-inline: 0;
+    }
+
+    .season-link--spring {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .season-link--winter {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .season-link--summer {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .season-link--fall {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .calendar-main {
+        padding: 0.5rem max(8rem, calc(env(safe-area-inset-right) + 7.5rem))
+            0.25rem max(0.5rem, env(safe-area-inset-left));
+    }
+
+    .calendar-figure {
+        width: 100%;
+        height: 100%;
+    }
+
+    .calendar-image {
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        object-fit: contain;
+    }
+
+    .back-link {
+        top: 50%;
+        right: -7.25rem;
+        bottom: auto;
+        width: 6.75rem;
+        transform: translateY(-50%);
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+        transform: translateY(-50%) scale(1.08);
     }
 }
 
