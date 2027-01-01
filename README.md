@@ -43,6 +43,7 @@ SVC Calendar was originally created in 2021 as one of my first web projects. It 
 - Original page artwork stored locally in `assets/`
 - Responsive 2×2 season selection grid
 - Flexible calendar pages with seasonal backgrounds
+- Dedicated phone layouts for landscape and portrait, fitting one screen
 - Keyboard focus states and reduced-motion support
 - No JavaScript, framework, or build step required
 
